@@ -1,0 +1,10 @@
+all 1
+average 1
+idnametotal 1
+john 2
+of 1
+sally 1
+scoresscore 1
+scoressum 1
+student 1
+trevor 1

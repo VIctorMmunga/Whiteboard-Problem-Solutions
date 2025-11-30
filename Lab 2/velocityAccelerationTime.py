@@ -1,7 +1,7 @@
 # Name: Victor Mmunga
 # Date: 9, 11, 2025
 # Lab #: 2
-# Description: this programm Calculates final velocity from initial velocity, acceleration, and time.
+# Description: this programm appCalculates final velocity from initial velocity, acceleration, and time.
 
 # CITATION - Formula: v = u + (a * t)
 # CITATION - URL: https://www.cuemath.com/physics/velocity-formula/
