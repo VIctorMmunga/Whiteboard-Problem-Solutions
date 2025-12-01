@@ -15,26 +15,19 @@ if not pygame.font:
     print("Warning, fonts disabled")
 if not pygame.mixer:
     print("Warning, sound disabled")
-
 main_dir = os.path.split(os.path.abspath(__file__))[0]
 data_dir = os.path.join(main_dir, "data")
-
-
 # functions to create our resources
 def load_image(name, colorkey=None, scale=1):
     fullname = os.path.join(data_dir, name)
     image = pygame.image.load(fullname)
     image = image.convert()
-
     image = pygame.transform.scale_by(image, scale)
-
     if colorkey is not None:
         if colorkey == -1:
             colorkey = image.get_at((0, 0))
         image.set_colorkey(colorkey, pygame.RLEACCEL)
     return image, image.get_rect()
-
-
 def load_sound(name):
     class NoneSound:
         def play(self):
